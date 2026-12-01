@@ -32,6 +32,52 @@ details[open] summary:after{content:"−"}
 footer{text-align:center;padding:20px 16px;color:var(--muted);font-size:.82rem}
 .hidden{display:none!important}
 @media(min-width:700px){main{padding-top:30px}.faq-list{grid-template-columns:1fr 1fr}details{align-self:start}}
+
+.quiz-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin: 20px 0 24px;
+  padding: 20px;
+  border: 1px solid #c9dfed;
+  border-radius: 16px;
+  background: linear-gradient(120deg, #eaf3f8, #fff);
+}
+
+.quiz-banner h2 {
+  margin: 0 0 5px;
+  font-size: 1.15rem;
+}
+
+.quiz-banner p {
+  margin: 0;
+  color: #52677b;
+  font-size: .92rem;
+}
+
+.quiz-button {
+  display: inline-block;
+  flex-shrink: 0;
+  padding: 11px 17px;
+  border-radius: 10px;
+  background: #102b46;
+  color: white;
+  text-decoration: none;
+  font-weight: 650;
+}
+
+.quiz-button:hover {
+  background: #2477a8;
+}
+
+@media (max-width: 560px) {
+  .quiz-banner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
 </style>
 </head>
 <body>
@@ -43,6 +89,17 @@ footer{text-align:center;padding:20px 16px;color:var(--muted);font-size:.82rem}
 </div></header>
 <main class="wrap">
   <p class="intro">Choose a topic or search for a question. Tap any question to read its answer.</p>
+  
+<section class="quiz-banner" aria-label="ECT knowledge quiz">
+  <div>
+    <h2>How much do you know about ECT?</h2>
+    <p>Challenge common myths with 15 quick questions. Learn something new along the way!</p>
+  </div>
+  <a class="quiz-button" href="/quiz/">Take the Quiz →</a>
+</section>
+
+  
+  
   <nav id="categories" class="category-nav" aria-label="FAQ categories"></nav>
   <div class="section-head"><h2 id="sectionTitle">Frequently asked questions</h2><span id="count" class="count"></span></div>
   <section id="faqList" class="faq-list" aria-live="polite"></section>

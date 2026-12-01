@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b46">
+  <meta name="description" content="Test your knowledge about ECT with 15 interactive questions. Learn to separate myths from facts.">
+
+  <title>ECT Knowledge Quiz | Understanding ECT</title>
+
+  <link rel="stylesheet" href="quiz.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <a href="/" class="back-link">← Back to ECT FAQs</a>
+    <div class="brand">ECT INFORMATION & AWARENESS</div>
+  </header>
+
+  <main class="container">
+
+    <!-- INTRODUCTION -->
+    <section id="welcomeScreen" class="screen welcome-screen">
+      <div class="icon-circle">🧠</div>
+
+      <p class="eyebrow">MYTHS VS FACTS</p>
+
+      <h1>How much do you know about ECT?</h1>
+
+      <p class="subtitle">
+        Think you know the facts about Electroconvulsive Therapy?
+        Take this quick quiz and challenge some common misconceptions.
+      </p>
+
+      <div class="quiz-info">
+        <div>
+          <strong>15</strong>
+          <span>Questions</span>
+        </div>
+        <div>
+          <strong>20 sec</strong>
+          <span>Per question</span>
+        </div>
+        <div>
+          <strong>15</strong>
+          <span>Maximum score</span>
+        </div>
+      </div>
+
+      <div class="instructions">
+        <h3>How it works</h3>
+        <ul>
+          <li>Choose whether each statement is a myth or a fact.</li>
+          <li>You have 10 seconds to answer each question.</li>
+          <li>Correct answers earn 1 point. There is no negative marking.</li>
+          <li>Learn the explanation after every question.</li>
+          <li>If time runs out, the question is counted as unanswered.</li>
+        </ul>
+      </div>
+
+      <button id="startButton" class="primary-button">
+        Start Quiz →
+      </button>
+
+      <p class="small-note">No registration required. Just play and learn!</p>
+    </section>
+
+
+    <!-- QUIZ SCREEN -->
+    <section id="quizScreen" class="screen hidden">
+
+      <div class="quiz-topline">
+        <span id="questionCounter">Question 1 of 15</span>
+        <span id="scoreDisplay">Score: 0</span>
+      </div>
+
+      <div class="progress-track">
+        <div id="progressBar" class="progress-bar"></div>
+      </div>
+
+      <div class="timer-container">
+        <div class="timer-label">TIME REMAINING</div>
+        <div id="timer" class="timer">10</div>
+      </div>
+
+      <div class="question-card">
+
+        <p class="eyebrow">IS THIS A MYTH OR A FACT?</p>
+
+        <h2 id="questionText">
+          Question appears here
+        </h2>
+
+        <div class="answer-buttons">
+          <button id="mythButton" class="answer-button myth-button">
+            <span class="answer-icon">✕</span>
+            <span>MYTH</span>
+          </button>
+
+          <button id="factButton" class="answer-button fact-button">
+            <span class="answer-icon">✓</span>
+            <span>FACT</span>
+          </button>
+        </div>
+
+        <div id="feedback" class="feedback hidden" aria-live="polite">
+          <h3 id="feedbackTitle"></h3>
+          <p id="feedbackText"></p>
+        </div>
+
+        <button id="nextButton" class="primary-button hidden">
+          Next Question →
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- RESULTS SCREEN -->
+    <section id="resultScreen" class="screen hidden">
+
+      <div class="icon-circle">🏆</div>
+
+      <p class="eyebrow">QUIZ COMPLETED</p>
+
+      <h1 id="resultHeading">Well done!</h1>
+
+      <div class="final-score">
+        <span id="finalScore">0</span>
+        <span class="score-total">/ 15</span>
+      </div>
+
+      <p id="resultMessage" class="subtitle"></p>
+
+      <div class="result-stats">
+        <div>
+          <strong id="correctCount">0</strong>
+          <span>Correct</span>
+        </div>
+        <div>
+          <strong id="wrongCount">0</strong>
+          <span>Incorrect</span>
+        </div>
+        <div>
+          <strong id="unansweredCount">0</strong>
+          <span>Unanswered</span>
+        </div>
+      </div>
+
+      <button id="restartButton" class="primary-button">
+        Try Again ↻
+      </button>
+
+      <a href="/" class="secondary-link">
+        Explore ECT FAQs →
+      </a>
+
+      <p class="small-note">
+        Understanding ECT helps us challenge misconceptions
+        and encourage informed conversations.
+      </p>
+
+    </section>
+
+  </main>
+
+  <footer>
+    Educational resource | Understanding ECT
+  </footer>
+
+  <script src="questions.js"></script>
+  <script src="quiz.js"></script>
+
+</body>
+</html>
