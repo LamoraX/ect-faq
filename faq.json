@@ -1,0 +1,248 @@
+[
+  {
+    "id": "understanding-01",
+    "category": "Understanding ECT",
+    "question": "What is Electroconvulsive Therapy (ECT)?",
+    "answer": "ECT is a medical treatment in which a carefully controlled electrical stimulus is delivered to the brain under general anaesthesia. It produces a brief, controlled seizure in the brain that can help improve symptoms of certain psychiatric conditions."
+  },
+  {
+    "id": "understanding-02",
+    "category": "Understanding ECT",
+    "question": "Does our brain naturally use electricity?",
+    "answer": "Yes. Brain cells, called neurons, communicate through electrical and chemical signals. ECT uses the brain's electrical activity as part of its therapeutic mechanism."
+  },
+  {
+    "id": "understanding-03",
+    "category": "Understanding ECT",
+    "question": "How does ECT work?",
+    "answer": "ECT is associated with changes in brain signalling, neuroplasticity and the activity of brain circuits involved in mood and other functions. The precise mechanisms are still being studied."
+  },
+  {
+    "id": "understanding-04",
+    "category": "Understanding ECT",
+    "question": "When was ECT first developed?",
+    "answer": "ECT was developed in the 1930s. Its methods have changed substantially with advances in anaesthesia, equipment, clinical practice and research."
+  },
+  {
+    "id": "understanding-05",
+    "category": "Understanding ECT",
+    "question": "Is ECT still used around the world?",
+    "answer": "Yes. ECT continues to be used in many countries, including India, the USA, the UK, Canada and Australia."
+  },
+  {
+    "id": "indications-01",
+    "category": "When and Why is ECT Used?",
+    "question": "Which mental health conditions can be treated with ECT?",
+    "answer": "ECT is used in selected cases of conditions such as severe depression, bipolar disorder, schizophrenia and schizoaffective disorder. Its role depends on the clinical presentation and treatment goals."
+  },
+  {
+    "id": "indications-02",
+    "category": "When and Why is ECT Used?",
+    "question": "Why might a psychiatrist recommend ECT?",
+    "answer": "ECT may be considered when symptoms are severe, when a rapid response is important, or when other treatments have not helped sufficiently. Examples can include severe depression with suicidal risk, severe agitation and catatonia. The decision is individualised."
+  },
+  {
+    "id": "indications-03",
+    "category": "When and Why is ECT Used?",
+    "question": "Is ECT only used when medicines fail?",
+    "answer": "No. ECT is not necessarily a last resort. A psychiatrist may recommend it based on symptoms, illness severity, previous treatment history and the need for a timely response. It may also be used alongside medication."
+  },
+  {
+    "id": "indications-04",
+    "category": "When and Why is ECT Used?",
+    "question": "Does everyone admitted to a psychiatric hospital receive ECT?",
+    "answer": "No. ECT is recommended only for selected patients based on clinical need. The source video script notes that nearly 90% of patients admitted to psychiatric wards do not receive ECT."
+  },
+  {
+    "id": "indications-05",
+    "category": "When and Why is ECT Used?",
+    "question": "How effective is ECT?",
+    "answer": "The source video script reports response rates of up to 80–90% for appropriate indications. Response varies by diagnosis, individual circumstances and how improvement is defined; this figure should not be interpreted as a guarantee."
+  },
+  {
+    "id": "myths-01",
+    "category": "Myths and Misconceptions",
+    "question": "Is ECT a punishment for people with mental illness?",
+    "answer": "No. ECT is a medical treatment intended to improve a person's health. It is not a punishment or a disciplinary measure."
+  },
+  {
+    "id": "myths-02",
+    "category": "Myths and Misconceptions",
+    "question": "Is ECT given forcefully without the patient's consent?",
+    "answer": "ECT involves explaining the proposed treatment, its potential benefits and risks, and obtaining consent in accordance with applicable law and institutional policy. Consent requirements and any exceptions should be discussed with the treating team."
+  },
+  {
+    "id": "myths-03",
+    "category": "Myths and Misconceptions",
+    "question": "Is ECT a painful procedure?",
+    "answer": "ECT is performed under general anaesthesia. The patient is unconscious during the electrical stimulation. Muscle-relaxing medication is also used to reduce body movements."
+  },
+  {
+    "id": "myths-04",
+    "category": "Myths and Misconceptions",
+    "question": "Will my body shake violently during ECT?",
+    "answer": "Modern ECT is performed under general anaesthesia with muscle-relaxing medication. This greatly reduces visible body movements during the seizure."
+  },
+  {
+    "id": "myths-05",
+    "category": "Myths and Misconceptions",
+    "question": "Does ECT erase bad memories?",
+    "answer": "No. ECT is not a memory-erasing treatment. Its therapeutic effects are related to changes in brain activity and functioning, not selective deletion of unpleasant memories."
+  },
+  {
+    "id": "myths-06",
+    "category": "Myths and Misconceptions",
+    "question": "Does needing ECT mean that a person is weak or incurable?",
+    "answer": "No. Needing ECT does not indicate weakness or that someone is beyond recovery. It is one of several medical treatments available for certain psychiatric conditions."
+  },
+  {
+    "id": "myths-07",
+    "category": "Myths and Misconceptions",
+    "question": "Will a person become dependent on ECT forever?",
+    "answer": "No. Many patients do not require ECT indefinitely. Some continue with medication after an acute course; a smaller proportion may be advised maintenance ECT based on their clinical condition."
+  },
+  {
+    "id": "procedure-01",
+    "category": "The ECT Procedure",
+    "question": "What happens before an ECT session?",
+    "answer": "An anaesthetist reviews the patient's medical history, examines them and considers investigations such as blood tests and an ECG, along with other tests when needed. The team assesses suitability for general anaesthesia before proceeding."
+  },
+  {
+    "id": "procedure-02",
+    "category": "The ECT Procedure",
+    "question": "Why do patients need to fast before ECT?",
+    "answer": "Fasting before general anaesthesia helps reduce the risk of complications such as regurgitation and aspiration. Follow the exact fasting instructions provided by the treating team; do not rely on a general time mentioned online."
+  },
+  {
+    "id": "procedure-03",
+    "category": "The ECT Procedure",
+    "question": "Will I be given anaesthesia during ECT?",
+    "answer": "Yes. ECT is performed under general anaesthesia. Anaesthetic medication is administered by the anaesthesia team, and a muscle relaxant is used."
+  },
+  {
+    "id": "procedure-04",
+    "category": "The ECT Procedure",
+    "question": "How long does the electrical stimulation last?",
+    "answer": "The source video script describes electrical stimulation lasting approximately 1–10 seconds. The stimulus settings are selected by the treating team and brain activity is monitored using EEG."
+  },
+  {
+    "id": "procedure-05",
+    "category": "The ECT Procedure",
+    "question": "Where is the electrical current applied?",
+    "answer": "ECT electrodes are placed at specific locations on the head. Electrode placement is selected by the treating psychiatrist according to the treatment plan."
+  },
+  {
+    "id": "procedure-06",
+    "category": "The ECT Procedure",
+    "question": "What happens immediately after ECT?",
+    "answer": "After the procedure, the patient is monitored by the anaesthesia and nursing teams while they recover from anaesthesia and regain orientation and physical balance. Recovery time varies between individuals."
+  },
+  {
+    "id": "procedure-07",
+    "category": "The ECT Procedure",
+    "question": "Can my family meet me after the procedure?",
+    "answer": "Usually, once the patient has recovered sufficiently and the treating team considers it appropriate, they can meet their family."
+  },
+  {
+    "id": "safety-01",
+    "category": "Safety and Side Effects",
+    "question": "Does ECT cause memory problems?",
+    "answer": "Some people experience memory difficulties during or after ECT. These can affect recent events and other aspects of memory. The degree and duration vary; many difficulties improve after treatment, but some memory problems can persist. Discuss any concerns with the treating psychiatrist."
+  },
+  {
+    "id": "safety-02",
+    "category": "Safety and Side Effects",
+    "question": "Does ECT cause permanent brain damage?",
+    "answer": "ECT is not intended to damage the brain. However, cognitive and memory adverse effects can occur and should be monitored. Ask the treating team about the evidence, individual risks and how cognition will be assessed."
+  },
+  {
+    "id": "safety-03",
+    "category": "Safety and Side Effects",
+    "question": "Can ECT change someone's personality or intelligence?",
+    "answer": "ECT is intended to treat symptoms of illness, not to change personality or intelligence. Cognitive effects, particularly memory difficulties, can occur and should be discussed and monitored."
+  },
+  {
+    "id": "safety-04",
+    "category": "Safety and Side Effects",
+    "question": "What are the common side effects of ECT?",
+    "answer": "Possible side effects include headache, muscle aches, nausea, drowsiness, temporary confusion, changes in blood pressure and memory difficulties. The type, severity and duration vary between individuals."
+  },
+  {
+    "id": "safety-05",
+    "category": "Safety and Side Effects",
+    "question": "Are there risks associated with anaesthesia during ECT?",
+    "answer": "Yes. As with other procedures involving general anaesthesia, there are anaesthesia-related risks. The anaesthetist assesses the patient's health and monitors them throughout the procedure."
+  },
+  {
+    "id": "safety-06",
+    "category": "Safety and Side Effects",
+    "question": "Is ECT safe for people with other medical conditions?",
+    "answer": "Safety depends on the individual's medical condition, anaesthetic risk and the potential benefits of treatment. The psychiatrist and anaesthetist assess these factors before proceeding."
+  },
+  {
+    "id": "course-01",
+    "category": "Treatment Course and Recovery",
+    "question": "How many ECT sessions will I need?",
+    "answer": "The number varies according to the illness, its severity, response to treatment and individual factors. The source video script mentions that some patients may require 6–8 sessions or more."
+  },
+  {
+    "id": "course-02",
+    "category": "Treatment Course and Recovery",
+    "question": "How frequently is ECT administered?",
+    "answer": "The source video script describes a typical frequency of 2–3 sessions per week. The treating team determines the schedule according to clinical needs and safety."
+  },
+  {
+    "id": "course-03",
+    "category": "Treatment Course and Recovery",
+    "question": "How quickly will I improve after starting ECT?",
+    "answer": "Improvement varies from person to person. Some patients improve during the course, while others need additional sessions. The psychiatrist monitors response throughout treatment."
+  },
+  {
+    "id": "course-04",
+    "category": "Treatment Course and Recovery",
+    "question": "Will I need ECT again after completing treatment?",
+    "answer": "Not necessarily. Many patients continue medication after an ECT course. Some people with recurrent or persistent symptoms may benefit from continuation or maintenance ECT after an individual assessment."
+  },
+  {
+    "id": "special-01",
+    "category": "ECT in Special Populations",
+    "question": "Can children and adolescents receive ECT?",
+    "answer": "ECT may be considered for selected children and adolescents when clinically appropriate. This requires specialist assessment and careful consideration of benefits, risks and applicable consent requirements."
+  },
+  {
+    "id": "special-02",
+    "category": "ECT in Special Populations",
+    "question": "Can older adults receive ECT?",
+    "answer": "Yes. Older adults may receive ECT when clinically indicated. Physical health, medical conditions, anaesthetic risks and cognitive status require careful assessment."
+  },
+  {
+    "id": "special-03",
+    "category": "ECT in Special Populations",
+    "question": "Can pregnant women receive ECT?",
+    "answer": "ECT may be considered during pregnancy in selected situations. The decision requires an individualised assessment involving the treating psychiatrist, anaesthetist and obstetric team."
+  },
+  {
+    "id": "nimhans-01",
+    "category": "ECT at NIMHANS",
+    "question": "How frequently is ECT performed at NIMHANS?",
+    "answer": "The source video script states that NIMHANS administers up to 10,000 ECT sessions annually to approximately 1,100–1,300 patients. Confirm that these figures are current before public display."
+  },
+  {
+    "id": "nimhans-02",
+    "category": "ECT at NIMHANS",
+    "question": "Is ECT widely used internationally?",
+    "answer": "Yes. The source video script describes ECT use in several countries, including the USA, UK, Canada, Australia and countries across Europe and Asia."
+  },
+  {
+    "id": "nimhans-03",
+    "category": "ECT at NIMHANS",
+    "question": "Where can I get more information about ECT?",
+    "answer": "Speak to your treating psychiatrist or the ECT team at the hospital. They can address questions about your individual circumstances, treatment options and consent."
+  },
+  {
+    "id": "misc-01",
+    "category": "Miscellaneous",
+    "question": "Can I ask a question that is not listed here?",
+    "answer": "Yes. Please speak to a member of the ECT team at the stall or ask your treating psychiatrist. Frequently asked questions may be added to this section after the workshop."
+  }
+]
