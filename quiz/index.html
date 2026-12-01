@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -53,7 +52,7 @@
         <h3>How it works</h3>
         <ul>
           <li>Choose whether each statement is a myth or a fact.</li>
-          <li>You have 10 seconds to answer each question.</li>
+          <li>You have 20 seconds to answer each question.</li>
           <li>Correct answers earn 1 point. There is no negative marking.</li>
           <li>Learn the explanation after every question.</li>
           <li>If time runs out, the question is counted as unanswered.</li>
@@ -64,7 +63,33 @@
         Start Quiz →
       </button>
 
-      <p class="small-note">No registration required. Just play and learn!</p>
+      <p class="small-note">
+        No registration required. Leaderboard participation is optional.
+      </p>
+
+      <!-- GLOBAL LEADERBOARD -->
+      <section class="leaderboard-panel">
+        <div class="leaderboard-heading">
+          <div>
+            <p class="eyebrow">GLOBAL CHALLENGE</p>
+            <h2>🏆 Top 20 participants</h2>
+          </div>
+
+          <button id="refreshLeaderboardButton" class="refresh-button" type="button">
+            ↻ Refresh
+          </button>
+        </div>
+
+        <p class="leaderboard-note">
+          Ranked by score, then fastest completion time.
+        </p>
+
+        <p id="leaderboardStatusWelcome" class="leaderboard-status" aria-live="polite">
+          Loading leaderboard...
+        </p>
+
+        <ol id="leaderboardListWelcome" class="leaderboard-list"></ol>
+      </section>
     </section>
 
 
@@ -82,16 +107,14 @@
 
       <div class="timer-container">
         <div class="timer-label">TIME REMAINING</div>
-        <div id="timer" class="timer">10</div>
+        <div id="timer" class="timer">20</div>
       </div>
 
       <div class="question-card">
 
         <p class="eyebrow">IS THIS A MYTH OR A FACT?</p>
 
-        <h2 id="questionText">
-          Question appears here
-        </h2>
+        <h2 id="questionText">Question appears here</h2>
 
         <div class="answer-buttons">
           <button id="mythButton" class="answer-button myth-button">
@@ -115,7 +138,6 @@
         </button>
 
       </div>
-
     </section>
 
 
@@ -149,6 +171,63 @@
           <span>Unanswered</span>
         </div>
       </div>
+
+      <!-- OPTIONAL LEADERBOARD SUBMISSION -->
+      <section class="leaderboard-submit">
+        <h2>🏆 Join the global leaderboard</h2>
+
+        <p>
+          Want to see your score on the public leaderboard?
+          Choose a nickname and submit your result.
+        </p>
+
+        <p class="privacy-note">
+          Optional. Your nickname, score and completion time will be publicly visible.
+          Please don't use your real name or personal information.
+        </p>
+
+        <form id="leaderboardForm">
+          <label for="nicknameInput">Choose a nickname</label>
+
+          <input
+            type="text"
+            id="nicknameInput"
+            name="nickname"
+            minlength="2"
+            maxlength="20"
+            pattern="[A-Za-z0-9 _-]+"
+            autocomplete="off"
+            placeholder="e.g. BrainExplorer"
+            required
+          >
+
+          <button id="submitScoreButton" class="primary-button" type="submit">
+            Submit my score
+          </button>
+        </form>
+
+        <p id="submitStatus" class="leaderboard-status" aria-live="polite"></p>
+      </section>
+
+      <!-- LEADERBOARD AFTER QUIZ -->
+      <section class="leaderboard-panel">
+        <div class="leaderboard-heading">
+          <div>
+            <p class="eyebrow">GLOBAL CHALLENGE</p>
+            <h2>🏆 Top 20 participants</h2>
+          </div>
+
+          <button id="refreshLeaderboardResultsButton" class="refresh-button" type="button">
+            ↻ Refresh
+          </button>
+        </div>
+
+        <p id="leaderboardStatusResults" class="leaderboard-status" aria-live="polite">
+          Loading leaderboard...
+        </p>
+
+        <ol id="leaderboardListResults" class="leaderboard-list"></ol>
+      </section>
 
       <button id="restartButton" class="primary-button">
         Try Again ↻

@@ -414,3 +414,181 @@ footer {
     animation-duration: 0.01ms !important;
   }
 }
+
+/* ============================================
+   GLOBAL LEADERBOARD
+============================================ */
+
+.leaderboard-panel,
+.leaderboard-submit {
+  margin-top: 30px;
+  padding: 22px;
+  border: 1px solid #d7e3ed;
+  border-radius: 16px;
+  background: #ffffff;
+  text-align: left;
+}
+
+.leaderboard-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.leaderboard-heading h2,
+.leaderboard-submit h2 {
+  margin: 4px 0 8px;
+  color: #102b46;
+  font-size: 1.2rem;
+}
+
+.leaderboard-note,
+.leaderboard-submit > p {
+  color: #617387;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.leaderboard-status {
+  color: #617387;
+  font-size: 0.9rem;
+  margin: 14px 0;
+}
+
+.refresh-button {
+  flex-shrink: 0;
+  padding: 8px 12px;
+  border: 1px solid #c9d8e5;
+  border-radius: 8px;
+  background: #f4f8fb;
+  color: #102b46;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.refresh-button:hover {
+  background: #e6f0f7;
+}
+
+.leaderboard-list {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+}
+
+.leaderboard-entry {
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr) 55px 65px;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 4px;
+  border-bottom: 1px solid #edf1f5;
+  font-size: 0.9rem;
+}
+
+.leaderboard-entry:last-child {
+  border-bottom: none;
+}
+
+.leaderboard-rank {
+  color: #8292a2;
+  font-weight: 700;
+}
+
+.leaderboard-name {
+  color: #243b53;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.leaderboard-score {
+  color: #102b46;
+  font-weight: 750;
+  text-align: right;
+}
+
+.leaderboard-time {
+  color: #718096;
+  font-size: 0.82rem;
+  text-align: right;
+  white-space: nowrap;
+}
+
+
+/* ============================================
+   SUBMISSION FORM
+============================================ */
+
+.leaderboard-submit label {
+  display: block;
+  margin: 16px 0 7px;
+  color: #243b53;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+.leaderboard-submit input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid #c9d8e5;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #102b46;
+  font: inherit;
+  outline: none;
+}
+
+.leaderboard-submit input:focus {
+  border-color: #2477a8;
+  box-shadow: 0 0 0 3px rgba(36, 119, 168, 0.12);
+}
+
+.leaderboard-submit .primary-button {
+  margin-top: 14px;
+  width: 100%;
+}
+
+.leaderboard-submit .primary-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.privacy-note {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #f3f7fa;
+  font-size: 0.82rem !important;
+}
+
+#submitStatus {
+  min-height: 20px;
+}
+
+
+/* ============================================
+   MOBILE
+============================================ */
+
+@media (max-width: 480px) {
+  .leaderboard-panel,
+  .leaderboard-submit {
+    padding: 16px;
+  }
+
+  .leaderboard-entry {
+    grid-template-columns: 24px minmax(0, 1fr) 48px 55px;
+    gap: 5px;
+    font-size: 0.82rem;
+  }
+
+  .leaderboard-time {
+    font-size: 0.75rem;
+  }
+
+  .leaderboard-heading h2 {
+    font-size: 1.05rem;
+  }
+}
