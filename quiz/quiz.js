@@ -93,6 +93,9 @@ function startQuiz() {
   submitScoreButton.textContent = "Submit my score";
   leaderboardForm.reset();
 
+  leaderboardForm.hidden = false;
+  document.querySelector(".leaderboard-submit").classList.remove("submitted");
+
   welcomeScreen.classList.add("hidden");
   resultScreen.classList.add("hidden");
   quizScreen.classList.remove("hidden");
@@ -446,9 +449,12 @@ async function submitScore(event) {
     }
 
     submitStatus.textContent =
-      "Your attempt has been received. Your leaderboard entry changes only if this is your best score (or a faster tie).";
+    "✓ Score submitted! Your best result is now recorded.";
 
     submitScoreButton.textContent = "Submitted";
+
+    leaderboardForm.hidden = true;
+    document.querySelector(".leaderboard-submit").classList.add("submitted");
 
     await loadLeaderboard();
 
