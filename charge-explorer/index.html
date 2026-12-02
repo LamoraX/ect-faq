@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123653">
+  <title>ECT Charge Explorer | Manotsava</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div class="brand">
+        <div class="brand-logos">
+          <img src="../images/nimhans-logo.png" alt="NIMHANS">
+          <span class="brand-divider"></span>
+          <img src="../images/manotsava-logo3.png" alt="Manotsava Fest">
+        </div>
+        <span class="brand-title">ECT: Bust Myths, Know the Facts!</span>
+      </div>
+
+      <a class="back" href="../">← Back to ECT FAQs</a>
+    </header>
+
+    <section class="intro">
+      <div class="eyebrow">Explore the science</div>
+      <h1>How much electrical charge does ECT deliver?</h1>
+      <p>Adjust the stimulus settings and watch the pulse train change. The calculated charge and comparisons update instantly.</p>
+    </section>
+
+    <section class="layout" aria-label="ECT charge calculator">
+      <div>
+        <section class="panel">
+          <h2>Adjust the stimulus parameters</h2>
+          <div class="control">
+            <div class="control-head"><label for="current">Current</label><output id="currentOut" for="current">800 mA</output></div>
+            <input id="current" type="range" min="500" max="1000" step="50" value="800">
+            <div class="range-limits"><span>500 mA</span><span>1000 mA</span></div>
+          </div>
+          <div class="control">
+            <div class="control-head"><label for="width">Pulse width</label><output id="widthOut" for="width">0.5 ms</output></div>
+            <input id="width" type="range" min="0.1" max="1.5" step="0.1" value="0.5">
+            <div class="range-limits"><span>0.1 ms</span><span>1.5 ms</span></div>
+          </div>
+          <div class="control">
+            <div class="control-head"><label for="pps">Pulses per second</label><output id="ppsOut" for="pps">50 PPS</output></div>
+            <input id="pps" type="range" min="50" max="125" step="5" value="75">
+            <div class="range-limits"><span>50 PPS</span><span>125 PPS</span></div>
+          </div>
+          <div class="control">
+            <div class="control-head"><label for="duration">Train duration</label><output id="durationOut" for="duration">4 seconds</output></div>
+            <input id="duration" type="range" min="0.5" max="10" step="0.5" value="2">
+            <div class="range-limits"><span>0.5 seconds</span><span>10 seconds</span></div>
+          </div>
+          <div class="result" aria-live="polite">
+            <div class="result-label">CALCULATED CHARGE</div>
+            <div class="result-number" id="charge">80</div>
+            <div class="result-unit">millicoulombs (mC)</div>
+            <div class="formula" id="formula">800 × 0.5 × 50 × 4 ÷ 1000 = 80 mC</div>
+          </div>
+        </section>
+
+        <section class="panel pulse-panel">
+          <div class="pulse-top">
+            <h2>Watch the pulse train</h2>
+            <button class="replay" id="replay" type="button">↻ Replay</button>
+          </div>
+          <div class="pulse-track" id="pulseTrack" role="img" aria-label="Animated representation of the electrical pulse train"></div>
+          <p class="pulse-caption" id="pulseCaption">200 pulses over 4 seconds. Each marker represents one pulse; animation is illustrative and not to scale.</p>
+        </section>
+      </div>
+
+      <section class="panel">
+        <h2>Putting the numbers into perspective</h2>
+        <div class="cards">
+          <article class="metric">
+            <div class="metric-icon" aria-hidden="true">∿</div>
+            <div class="metric-label">TOTAL PULSES</div>
+            <div class="metric-value" id="pulseCount">200</div>
+            <div class="metric-desc">Individual pulses delivered during the train.</div>
+          </article>
+          <article class="metric">
+            <div class="metric-icon" aria-hidden="true">↔</div>
+            <div class="metric-label">CUMULATIVE PULSE WIDTH</div>
+            <div class="metric-value" id="cumulativeWidth">100 ms</div>
+            <div class="metric-desc">Sum of the programmed pulse widths across the train.</div>
+          </article>
+          <article class="metric">
+            <div class="metric-icon" aria-hidden="true">1A</div>
+            <div class="metric-label">SAME CHARGE AT 1 AMP</div>
+            <div class="metric-value" id="oneAmpTime">80 ms</div>
+            <div class="metric-desc">Time a continuous 1 A current would take to transfer the same charge.</div>
+          </article>
+          <article class="metric">
+            <div class="metric-icon" aria-hidden="true">☼</div>
+            <div class="metric-label">ESTIMATED ENERGY</div>
+            <div class="metric-value" id="energyJ">14.1 J</div>
+            <div class="metric-desc" id="bulbEquivalent">About 1.6 seconds of energy used by a 9 W LED bulb.</div>
+          </article>
+        </div>
+        <div class="caveat"><strong>Important:</strong> The bulb comparison is an illustrative energy estimate using a 220 Ω reference impedance and an idealised rectangular-pulse calculation. Actual ECT energy depends on the device waveform and dynamic patient-circuit impedance. This is not a comparison of biological effect or electrical exposure.</div>
+      </section>
+    </section>
+    <div class="footer">Educational illustration only. This calculator does not determine or recommend clinical ECT settings.</div>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>

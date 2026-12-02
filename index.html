@@ -106,6 +106,74 @@ footer{text-align:center;padding:20px 16px;color:var(--muted);font-size:.82rem}
   font-weight: 600;
 }
 
+
+.charge-explorer-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 28px;
+  margin: 30px 0;
+  background: linear-gradient(135deg, #123653, #20577b);
+  color: white;
+  border-radius: 16px;
+}
+
+.charge-explorer-content {
+  max-width: 650px;
+}
+
+.feature-label {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: #75d6e8;
+}
+
+.charge-explorer-card h2 {
+  margin: 10px 0;
+  color: white;
+}
+
+.charge-explorer-card p {
+  color: #d5e4ee;
+  line-height: 1.6;
+}
+
+.charge-explorer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+  padding: 11px 17px;
+  background: white;
+  color: #123653;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 8px;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.charge-explorer-link:hover {
+  background: #e8f6fa;
+  transform: translateY(-2px);
+}
+
+.charge-explorer-icon {
+  font-size: 65px;
+}
+
+@media (max-width: 600px) {
+  .charge-explorer-card {
+    padding: 21px;
+  }
+
+  .charge-explorer-icon {
+    font-size: 38px;
+  }
+}
+
+
 </style>
 </head>
 <body>
@@ -132,6 +200,24 @@ footer{text-align:center;padding:20px 16px;color:var(--muted);font-size:.82rem}
   </div>
   <a class="quiz-button" href="/quiz/">Take the Quiz →</a>
 </section>
+
+<section class="charge-explorer-card">
+  <div class="charge-explorer-content">
+    <span class="feature-label">INTERACTIVE EXPLORATION</span>
+    <h2>How much electricity does ECT use?</h2>
+    <p>
+      Explore the science behind ECT. Adjust electrical stimulus
+      settings, watch the pulses in action, and understand what
+      the numbers mean.
+    </p>
+    <a href="charge-explorer/" class="charge-explorer-link">
+      <span>Explore the Charge Calculator</span>
+      <span aria-hidden="true">→</span>
+    </a>
+  </div>
+  <div class="charge-explorer-icon" aria-hidden="true">⚡</div>
+</section>
+
 
   
   
