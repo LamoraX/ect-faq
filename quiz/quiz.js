@@ -7,6 +7,16 @@ const TOTAL_TIME = 20;
 const API_BASE =
   "https://ect-quiz-leaderboard-api.aromalfeb15.workers.dev";
 
+const reviewScreen = document.getElementById("reviewScreen");
+const reviewList = document.getElementById("reviewList");
+const reviewSummary = document.getElementById("reviewSummary");
+
+const reviewAnswersButton =
+  document.getElementById("reviewAnswersButton");
+
+const backToResultsButton =
+  document.getElementById("backToResultsButton");  
+
 let quizQuestions = [];
 let currentQuestionIndex = 0;
 let score = 0;
@@ -19,6 +29,8 @@ let answered = false;
 
 let quizStartTime = null;
 let completionDurationMs = 0;
+
+let userAnswers = [];
 
 
 // ============================================
@@ -85,6 +97,8 @@ function startQuiz() {
   incorrect = 0;
   unanswered = 0;
 
+  userAnswers = [];  // Reset previous answers
+
   quizStartTime = Date.now();
   completionDurationMs = 0;
 
@@ -99,6 +113,7 @@ function startQuiz() {
   welcomeScreen.classList.add("hidden");
   resultScreen.classList.add("hidden");
   quizScreen.classList.remove("hidden");
+  reviewScreen.classList.add("hidden");
 
   showQuestion();
 }
@@ -187,12 +202,17 @@ function selectAnswer(selectedAnswer) {
 
   const isCorrect = selectedAnswer === question.answer;
 
+  userAnswers.push({
+    selectedAnswer,
+    isCorrect
+  });
+
   if (isCorrect) {
     score++;
   } else {
     incorrect++;
   }
-
+  
   showFeedback(isCorrect, question, selectedAnswer);
 }
 
@@ -202,6 +222,11 @@ function handleTimeout() {
 
   answered = true;
   unanswered++;
+
+  userAnswers.push({
+    selectedAnswer: null,
+    isCorrect: false
+  });
 
   const question = quizQuestions[currentQuestionIndex];
 
@@ -321,6 +346,120 @@ function showResults() {
   }
 
   loadLeaderboard();
+}
+
+// ============================================
+// ANSWER REVIEW
+// ============================================
+
+function showAnswerReview() {
+  clearInterval(timerInterval);
+
+  resultScreen.classList.add("hidden");
+  reviewScreen.classList.remove("hidden");
+
+  reviewList.replaceChildren();
+
+  reviewSummary.textContent =
+    `${score} correct · ${incorrect} incorrect · ${unanswered} unanswered`;
+
+  quizQuestions.forEach((question, index) => {
+    const response = userAnswers[index];
+
+    const selectedAnswer = response.selectedAnswer;
+    const correctAnswer = question.answer;
+
+    const isCorrect = response.isCorrect;
+    const isUnanswered = selectedAnswer === null;
+
+    const card = document.createElement("article");
+
+    card.className = "review-card";
+
+    if (isUnanswered) {
+      card.classList.add("review-unanswered");
+    } else if (isCorrect) {
+      card.classList.add("review-correct");
+    } else {
+      card.classList.add("review-incorrect");
+    }
+
+    const heading = document.createElement("div");
+    heading.className = "review-card-heading";
+
+    const number = document.createElement("span");
+    number.className = "review-number";
+    number.textContent = `Question ${index + 1}`;
+
+    const status = document.createElement("span");
+    status.className = "review-status";
+
+    if (isUnanswered) {
+      status.textContent = "Unanswered";
+    } else if (isCorrect) {
+      status.textContent = "✓ Correct";
+    } else {
+      status.textContent = "✕ Incorrect";
+    }
+
+    heading.append(number, status);
+
+    const statement = document.createElement("h3");
+    statement.className = "review-question";
+    statement.textContent = question.statement;
+
+    const yourAnswer = document.createElement("p");
+    yourAnswer.className = "review-answer";
+
+    yourAnswer.textContent =
+      `Your answer: ${selectedAnswer
+        ? selectedAnswer.toUpperCase()
+        : "Not answered"}`;
+
+    const correct = document.createElement("p");
+    correct.className = "review-correct-answer";
+
+    correct.textContent =
+      `Correct answer: ${correctAnswer.toUpperCase()}`;
+
+    const explanation = document.createElement("p");
+    explanation.className = "review-explanation";
+    explanation.textContent = question.explanation;
+
+    const explanationLabel = document.createElement("strong");
+    explanationLabel.textContent = "Explanation";
+
+    const explanationBlock = document.createElement("div");
+    explanationBlock.className = "review-explanation-block";
+
+    explanationBlock.append(explanationLabel, explanation);
+
+    card.append(
+      heading,
+      statement,
+      yourAnswer,
+      correct,
+      explanationBlock
+    );
+
+    reviewList.appendChild(card);
+  });
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+}
+
+
+function returnToResults() {
+  reviewScreen.classList.add("hidden");
+  resultScreen.classList.remove("hidden");
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
 }
 
 
@@ -504,6 +643,10 @@ nextButton.addEventListener("click", nextQuestion);
 
 leaderboardForm.addEventListener("submit", submitScore);
 
+reviewAnswersButton.addEventListener("click", showAnswerReview);
+
+backToResultsButton.addEventListener("click", returnToResults);
+
 document.getElementById("refreshLeaderboardButton")
   .addEventListener("click", loadLeaderboard);
 
@@ -520,3 +663,5 @@ quizScreen.classList.add("hidden");
 resultScreen.classList.add("hidden");
 
 loadLeaderboard();
+
+reviewScreen.classList.add("hidden");

@@ -615,3 +615,134 @@ footer {
 .leaderboard-submit form[hidden] {
   display: none;
 }
+
+/* ============================================
+   ANSWER REVIEW
+============================================ */
+
+.review-button {
+  margin: 20px 0;
+  background: var(--blue);
+}
+
+.review-button:hover {
+  background: var(--navy);
+}
+
+.review-summary {
+  margin: 20px 0;
+  padding: 14px;
+  border-radius: 10px;
+  background: var(--soft);
+  color: var(--navy);
+  font-weight: 700;
+  text-align: center;
+}
+
+.review-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 25px 0;
+}
+
+.review-card {
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--muted);
+  border-radius: 13px;
+  background: white;
+}
+
+.review-correct {
+  border-left-color: var(--green);
+}
+
+.review-incorrect {
+  border-left-color: var(--red);
+}
+
+.review-unanswered {
+  border-left-color: #d97706;
+}
+
+.review-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.review-number {
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.review-status {
+  font-size: 0.82rem;
+  font-weight: 750;
+}
+
+.review-correct .review-status {
+  color: var(--green);
+}
+
+.review-incorrect .review-status {
+  color: var(--red);
+}
+
+.review-unanswered .review-status {
+  color: #b45309;
+}
+
+.review-question {
+  margin: 0 0 15px;
+  color: var(--navy);
+  font-size: 1.05rem;
+  line-height: 1.45;
+}
+
+.review-answer,
+.review-correct-answer {
+  margin: 7px 0;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+.review-explanation-block {
+  margin-top: 15px;
+  padding: 14px;
+  border-radius: 9px;
+  background: var(--soft);
+  color: #29445b;
+  font-size: 0.9rem;
+}
+
+.review-explanation-block strong {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--navy);
+}
+
+.review-explanation {
+  margin: 0;
+  line-height: 1.6;
+}
+
+#backToResultsButton {
+  margin-top: 25px;
+}
+
+@media (max-width: 560px) {
+  .review-card {
+    padding: 16px;
+  }
+
+  .review-card-heading {
+    align-items: flex-start;
+  }
+}

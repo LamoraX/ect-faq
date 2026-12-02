@@ -171,6 +171,10 @@
         </div>
       </div>
 
+      <button id="reviewAnswersButton" class="primary-button review-button">
+        Review my answers ↓
+      </button>
+
       <!-- OPTIONAL LEADERBOARD SUBMISSION -->
       <section class="leaderboard-submit">
         <h2>🏆 Join the global leaderboard</h2>
@@ -242,6 +246,27 @@
       </p>
 
     </section>
+
+    <!-- ANSWER REVIEW SCREEN -->
+<section id="reviewScreen" class="screen hidden">
+
+  <p class="eyebrow">YOUR QUIZ REVIEW</p>
+  <h1>Let's review what you learned</h1>
+
+  <p class="subtitle">
+    Here are all 15 questions, your responses and the correct answers.
+    Take a moment to review the explanations.
+  </p>
+
+  <div class="review-summary" id="reviewSummary"></div>
+
+  <div id="reviewList" class="review-list"></div>
+
+  <button id="backToResultsButton" class="primary-button">
+    ← Back to Results
+  </button>
+
+</section>
 
   </main>
 
