@@ -69,7 +69,7 @@
     "id": "myths-02",
     "category": "Myths and Misconceptions",
     "question": "Is ECT given forcefully without the patient's consent?",
-    "answer": "ECT involves explaining the proposed treatment, its potential benefits and risks, and obtaining consent in accordance with applicable law and institutional policy. Consent requirements and any exceptions should be discussed with the treating team."
+    "answer": "Informed consent is always obtained before ECT after explaining the proposed treatment, its potential benefits, risks and alternatives. If the patient lacks the capacity to understand the information and make an informed decision, consent is obtained from their legally authorised representative or nominated representative, as applicable."
   },
   {
     "id": "myths-03",
@@ -147,13 +147,13 @@
     "id": "safety-01",
     "category": "Safety and Side Effects",
     "question": "Does ECT cause memory problems?",
-    "answer": "Some people experience memory difficulties during or after ECT. These can affect recent events and other aspects of memory. The degree and duration vary; many difficulties improve after treatment, but some memory problems can persist. Discuss any concerns with the treating psychiatrist."
+    "answer": "Some people experience memory difficulties during or after ECT. The degree and duration vary; it is generally mild, reversible, and limited to recent events. Discuss any concerns with the treating psychiatrist."
   },
   {
     "id": "safety-02",
     "category": "Safety and Side Effects",
     "question": "Does ECT cause permanent brain damage?",
-    "answer": "ECT is not intended to damage the brain. However, cognitive and memory adverse effects can occur and should be monitored. Ask the treating team about the evidence, individual risks and how cognition will be assessed."
+    "answer": "ECT doesnt cause permanent damage the brain. However, transient cognitive and memory adverse effects can occur and should be monitored. Ask the treating team about the evidence, individual risks and how cognition will be assessed."
   },
   {
     "id": "safety-03",
@@ -177,7 +177,7 @@
     "id": "safety-06",
     "category": "Safety and Side Effects",
     "question": "Is ECT safe for people with other medical conditions?",
-    "answer": "Safety depends on the individual's medical condition, anaesthetic risk and the potential benefits of treatment. The psychiatrist and anaesthetist assess these factors before proceeding."
+    "answer": "ECT can be safely administered to many people with co-existing medical conditions. However, the risks depend on the individual's health status and anaesthetic fitness. The psychiatrist and anaesthetist carefully assess the person's medical condition and potential risks before starting treatment."
   },
   {
     "id": "course-01",
@@ -195,7 +195,7 @@
     "id": "course-03",
     "category": "Treatment Course and Recovery",
     "question": "How quickly will I improve after starting ECT?",
-    "answer": "Improvement varies from person to person. Some patients improve during the course, while others need additional sessions. The psychiatrist monitors response throughout treatment."
+    "answer": "Improvement varies from person to person. The number of sessions needed is decided individually, based on how well a person responds to treatment. Your psychiatrist will regularly monitor your progress and any side effects throughout the course of treatment."
   },
   {
     "id": "course-04",

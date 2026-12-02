@@ -47,7 +47,7 @@ const questions = [
     statement: "ECT inevitably causes brain damage, reduces intelligence or changes a person's personality.",
     answer: "myth",
     explanation:
-      "These are not inevitable outcomes of modern ECT. However, memory and other cognitive side effects can occur and should be discussed with the treating team."
+      "These are not inevitable outcomes of modern ECT. However, temporary memory and other cognitive side effects can occur and should be discussed with the treating team."
   },
   {
     id: 8,
