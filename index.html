@@ -78,11 +78,46 @@ footer{text-align:center;padding:20px 16px;color:var(--muted);font-size:.82rem}
   }
 }
 
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-logos {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand-logos img {
+  height: 45px;
+  width: auto;
+  object-fit: contain;
+}
+
+.brand-divider {
+  height: 32px;
+  width: 1px;
+  background: #d9e0e8;
+}
+
+.brand-title {
+  font-weight: 600;
+}
+
 </style>
 </head>
 <body>
 <header><div class="wrap">
-  <div class="brand"><span class="brand-mark">✳</span><span>ECT • Information & Awareness</span></div>
+    <div class="brand">
+      <div class="brand-logos">
+        <img src="images/nimhans-logo.png" alt="NIMHANS">
+        <span class="brand-divider"></span>
+        <img src="images/manotsava-logo3.png" alt="Manotsava Fest">
+      </div>
+      <span class="brand-title">ECT: Bust Myths, Know the Facts!</span>
+    </div>
   <h1>Let's talk about ECT.</h1>
   <p>Understanding the treatment. Addressing concerns. Separating myths from facts.</p>
   <input id="search" class="search" type="search" placeholder="Search a question… e.g. memory, anaesthesia, safety" aria-label="Search FAQs">
